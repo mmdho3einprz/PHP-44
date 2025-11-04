@@ -1,0 +1,51 @@
+@font-face {
+    font-family: Pinar;
+    src: url(assets/fonts/PINAR-BOLD.TTF);
+    src: url(assets/fonts/PINAR-DS3-BOLD.TTF);
+    src: url(assets/fonts/PINAR-DS3-LIGHT.TTF);
+}
+
+p {
+    font-size: 28;
+    background-color: blue;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.content {
+
+    font-size: 38;
+    background-color: rgb(2, 139, 0);
+    border-radius: 8px;
+
+}
+
+#mmdho3ein {
+
+    font-size: 40;
+    background-color: yellow;
+    color: black;
+    border-radius: 6px;
+}
+
+.images {
+
+    height: 200px;
+    width: auto;
+    border-radius: 20px;
+    border: 2px;
+    border-color: black;
+
+}
+
+.images:hover{
+    opacity: 50px;
+    
+}
+
+#fa-text {
+
+    background-color: red;
+    color: #fff;
+    font-family: Pinar;
+}
